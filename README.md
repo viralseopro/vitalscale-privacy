@@ -1,0 +1,1 @@
+# vitalscale-privacy
